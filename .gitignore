@@ -1,0 +1,14 @@
+# Configuracoes WireGuard/OpenVPN da Proton contem a chave privada
+*.conf
+*.ovpn
+.env
+*.key
+
+# Diario local do lab (tem detalhes do ambiente); a versao publica e o README.md
+README-lab.md
+
+# Discos e imagens
+*.vhdx
+*.avhdx
+*.vhd
+*.iso
